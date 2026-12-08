@@ -1,14 +1,15 @@
 class Solution {
     public int findKthPositive(int[] a, int k) {
-        int n=a.length;
-        int l=0,h=n-1;
-        while(l<=h){
-            int m=l+(h-l)/2;
-            if(a[m]-m-1<k){
-                l=m+1;
-            }else h=m-1;
+        HashSet<Integer> set = new HashSet<>();
+        for(int x : a)
+            set.add(x);
+        int i = 1;
+        while(k > 0) {
+            if(!set.contains(i))
+                k--;
+            i++;
         }
-        return l+k;
 
+        return i-1;
     }
 }
