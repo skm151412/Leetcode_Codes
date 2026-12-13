@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/skm151412/Leetcode_Codes/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/skm151412/Leetcode_Codes/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/skm151412/Leetcode_Codes/tree/master/0560-subarray-sum-equals-k) |
+| [0771-jewels-and-stones](https://github.com/skm151412/Leetcode_Codes/tree/master/0771-jewels-and-stones) |
 | [0791-custom-sort-string](https://github.com/skm151412/Leetcode_Codes/tree/master/0791-custom-sort-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/skm151412/Leetcode_Codes/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/skm151412/Leetcode_Codes/tree/master/1248-count-number-of-nice-subarrays) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/skm151412/Leetcode_Codes/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/skm151412/Leetcode_Codes/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/skm151412/Leetcode_Codes/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0771-jewels-and-stones](https://github.com/skm151412/Leetcode_Codes/tree/master/0771-jewels-and-stones) |
 | [0791-custom-sort-string](https://github.com/skm151412/Leetcode_Codes/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/skm151412/Leetcode_Codes/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/skm151412/Leetcode_Codes/tree/master/0844-backspace-string-compare) |
