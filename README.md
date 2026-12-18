@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/skm151412/Leetcode_Codes/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/skm151412/Leetcode_Codes/tree/master/0063-unique-paths-ii) |
 | [0322-coin-change](https://github.com/skm151412/Leetcode_Codes/tree/master/0322-coin-change) |
+| [0410-split-array-largest-sum](https://github.com/skm151412/Leetcode_Codes/tree/master/0410-split-array-largest-sum) |
 | [0518-coin-change-ii](https://github.com/skm151412/Leetcode_Codes/tree/master/0518-coin-change-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/skm151412/Leetcode_Codes/tree/master/0907-sum-of-subarray-minimums) |
 | [1025-divisor-game](https://github.com/skm151412/Leetcode_Codes/tree/master/1025-divisor-game) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/skm151412/Leetcode_Codes/tree/master/0260-single-number-iii) |
 | [0303-range-sum-query-immutable](https://github.com/skm151412/Leetcode_Codes/tree/master/0303-range-sum-query-immutable) |
 | [0322-coin-change](https://github.com/skm151412/Leetcode_Codes/tree/master/0322-coin-change) |
+| [0410-split-array-largest-sum](https://github.com/skm151412/Leetcode_Codes/tree/master/0410-split-array-largest-sum) |
 | [0496-next-greater-element-i](https://github.com/skm151412/Leetcode_Codes/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/skm151412/Leetcode_Codes/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/skm151412/Leetcode_Codes/tree/master/0518-coin-change-ii) |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/skm151412/Leetcode_Codes/tree/master/0303-range-sum-query-immutable) |
+| [0410-split-array-largest-sum](https://github.com/skm151412/Leetcode_Codes/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/skm151412/Leetcode_Codes/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/skm151412/Leetcode_Codes/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/skm151412/Leetcode_Codes/tree/master/1004-max-consecutive-ones-iii) |
@@ -237,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/skm151412/Leetcode_Codes/tree/master/0222-count-complete-tree-nodes) |
 | [0278-first-bad-version](https://github.com/skm151412/Leetcode_Codes/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/skm151412/Leetcode_Codes/tree/master/0367-valid-perfect-square) |
+| [0410-split-array-largest-sum](https://github.com/skm151412/Leetcode_Codes/tree/master/0410-split-array-largest-sum) |
 | [0611-valid-triangle-number](https://github.com/skm151412/Leetcode_Codes/tree/master/0611-valid-triangle-number) |
 | [0704-binary-search](https://github.com/skm151412/Leetcode_Codes/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/skm151412/Leetcode_Codes/tree/master/0875-koko-eating-bananas) |
@@ -399,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/skm151412/Leetcode_Codes/tree/master/0011-container-with-most-water) |
 | [0135-candy](https://github.com/skm151412/Leetcode_Codes/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/skm151412/Leetcode_Codes/tree/master/0179-largest-number) |
+| [0410-split-array-largest-sum](https://github.com/skm151412/Leetcode_Codes/tree/master/0410-split-array-largest-sum) |
 | [0611-valid-triangle-number](https://github.com/skm151412/Leetcode_Codes/tree/master/0611-valid-triangle-number) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/skm151412/Leetcode_Codes/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/skm151412/Leetcode_Codes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
