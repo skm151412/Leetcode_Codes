@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/skm151412/Leetcode_Codes/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/skm151412/Leetcode_Codes/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/skm151412/Leetcode_Codes/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/skm151412/Leetcode_Codes/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/skm151412/Leetcode_Codes/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/skm151412/Leetcode_Codes/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/skm151412/Leetcode_Codes/tree/master/0319-bulb-switcher) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/skm151412/Leetcode_Codes/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/skm151412/Leetcode_Codes/tree/master/0063-unique-paths-ii) |
+| [0070-climbing-stairs](https://github.com/skm151412/Leetcode_Codes/tree/master/0070-climbing-stairs) |
 | [0322-coin-change](https://github.com/skm151412/Leetcode_Codes/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/skm151412/Leetcode_Codes/tree/master/0410-split-array-largest-sum) |
 | [0518-coin-change-ii](https://github.com/skm151412/Leetcode_Codes/tree/master/0518-coin-change-ii) |
@@ -520,4 +522,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/skm151412/Leetcode_Codes/tree/master/0796-rotate-string) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/skm151412/Leetcode_Codes/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
