@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/skm151412/Leetcode_Codes/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/skm151412/Leetcode_Codes/tree/master/0410-split-array-largest-sum) |
 | [0518-coin-change-ii](https://github.com/skm151412/Leetcode_Codes/tree/master/0518-coin-change-ii) |
+| [0746-min-cost-climbing-stairs](https://github.com/skm151412/Leetcode_Codes/tree/master/0746-min-cost-climbing-stairs) |
 | [0907-sum-of-subarray-minimums](https://github.com/skm151412/Leetcode_Codes/tree/master/0907-sum-of-subarray-minimums) |
 | [1025-divisor-game](https://github.com/skm151412/Leetcode_Codes/tree/master/1025-divisor-game) |
 ## Brainteaser
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/skm151412/Leetcode_Codes/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/skm151412/Leetcode_Codes/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/skm151412/Leetcode_Codes/tree/master/0739-daily-temperatures) |
+| [0746-min-cost-climbing-stairs](https://github.com/skm151412/Leetcode_Codes/tree/master/0746-min-cost-climbing-stairs) |
 | [0875-koko-eating-bananas](https://github.com/skm151412/Leetcode_Codes/tree/master/0875-koko-eating-bananas) |
 | [0907-sum-of-subarray-minimums](https://github.com/skm151412/Leetcode_Codes/tree/master/0907-sum-of-subarray-minimums) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/skm151412/Leetcode_Codes/tree/master/0950-reveal-cards-in-increasing-order) |
